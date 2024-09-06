@@ -1,4 +1,8 @@
-Events are used to react to events in-game. For example, if you need the bot to do something upon receiving a certain chat message, you can achieve that with events. To register an event to Housatic, use the `register()` method. The event identifier goes in the first argument, then a function containing code you want to run when the event is triggered goes in the second argument.
+## What are events?
+Events are used to react to events in-game. For example, if you need the bot to do something upon receiving a certain chat message, you can achieve that with events.
+
+## Registering events
+To register an event to Housatic, use the `register()` method. The event identifier goes in the first argument, then a function containing code you want to run when the event is triggered goes in the second argument.
 
 ```js
 // Referencing a predefined chat() function
@@ -19,7 +23,6 @@ register("houseJoin", () => {
 
 ### Housatic Events
 
-********
 | Event      | Description                                   |
 |------------|-----------------------------------------------|
 | houseSpawn | triggers when the bot joins any house         |
