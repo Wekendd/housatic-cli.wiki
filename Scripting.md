@@ -1,3 +1,4 @@
+# Events
 ## What are events?
 Events are used to react to events in-game. For example, if you need the bot to do something upon receiving a certain chat message, you can achieve that with events.
 
