@@ -1,4 +1,5 @@
 ### [Home](https://github.com/Wekendd/housatic-cli/wiki)
+### [Getting Started](https://github.com/Wekendd/housatic-cli/wiki/Getting-Started)
 ***
 ### Scripting
 ### [Events](https://github.com/Wekendd/housatic-cli/wiki/Events)
