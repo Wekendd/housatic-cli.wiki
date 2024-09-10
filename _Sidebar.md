@@ -1,4 +1,4 @@
-[Home](https://github.com/Wekendd/housatic-cli/wiki)
+### [Home](https://github.com/Wekendd/housatic-cli/wiki)
 ***
 Scripting
 * [Events](https://github.com/Wekendd/housatic-cli/wiki/Events)
