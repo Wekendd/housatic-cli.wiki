@@ -1,4 +1,4 @@
-## Housatic Wiki
+# Housatic Wiki
 ### [Home](https://github.com/Wekendd/housatic-cli/wiki)
 ### [Getting Started](https://github.com/Wekendd/housatic-cli/wiki/Getting-Started)
 
