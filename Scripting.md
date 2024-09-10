@@ -1,37 +1,6 @@
 # Getting started
 Scripting is the 
 
-# Events
-Events are used to react to events in-game. For example, if you need the bot to do something upon receiving a certain chat message, you can achieve that with events.
-
-## Registering an event
-To register an event to Housatic, use the global `register()` function. The event identifier goes in the first argument, then a function containing code you want to run when the event is triggered goes in the second argument.
-
-```js
-// Referencing a predefined chat() function
-register("chat", chat());
-
-function chat() {
-    // code to run
-}
-```
-```js
-// Using an anonymous arrow function
-register("houseSpawn", () => {
-    // runs upon joining any house
-});
-```
-
-## List of events
-
-| Event      | Output | Description                                   |
-|------------|--------|-----------------------------------------------|
-| houseSpawn | | triggers when the bot joins any house |
-| houseCrash | | triggers when the bot detects a chat message associated with house crashes |
-| chat       | | triggers when the bot receives a chat message. Supports criteria! |
-
-All mineflayer events are supported in addition to Housatic's built-in events. You can view a full list of them [here](https://github.com/PrismarineJS/mineflayer/blob/master/docs/api.md#events).
-
 
 ***
 
