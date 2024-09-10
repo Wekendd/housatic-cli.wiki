@@ -47,3 +47,7 @@ register("chat", (name) => {
     // The placeholder inside `{}` (in this case, 'name') will capture whatever text is in that spot, and you can use it in your code.
 }, "* Say hello to {name}!");
 ```
+
+***
+
+Great! Now that we know how to work with events, [let's move on to everything else](https://github.com/Wekendd/housatic-cli/wiki/Actions).
