@@ -1,3 +1,6 @@
+# Getting started
+Scripting is the 
+
 # Events
 Events are used to react to events in-game. For example, if you need the bot to do something upon receiving a certain chat message, you can achieve that with events.
 
@@ -19,9 +22,7 @@ register("houseSpawn", () => {
 });
 ```
 
-## List of supported Events
-
-### Housatic Events
+## List of events
 
 | Event      | Output | Description                                   |
 |------------|--------|-----------------------------------------------|
@@ -29,17 +30,14 @@ register("houseSpawn", () => {
 | houseCrash | | triggers when the bot detects a chat message associated with house crashes |
 | chat       | | triggers when the bot receives a chat message. Supports criteria! |
 
-### Mineflayer Events
-All mineflayer events are supported in addition to Housatic events. You can view a full list of them [here](https://github.com/PrismarineJS/mineflayer/blob/master/docs/api.md#events).
+All mineflayer events are supported in addition to Housatic's built-in events. You can view a full list of them [here](https://github.com/PrismarineJS/mineflayer/blob/master/docs/api.md#events).
 
 
 ***
 
-# Housatic Object
-The housatic object contains specialized functions provided by Housatic that are either relatively useful for easy bot management or directly related to Housatic itself.
 
-## Housatic Methods
-Housatic methods are built-in utility-focused functions, and can be accessed by using the global `housatic` object.
+# Housatic object
+The housatic object contains specialized methods provided by Housatic that are either useful for easy bot management or directly related to Housatic itself. Housatic provides a few built-in, which can be accessed by using the global `housatic` object.
 ```js
 housatic.chat("Hello World!"); // Send a chat message as the bot
 housatic.log("This is only in the logs!"); // Add messages to the console
@@ -51,5 +49,13 @@ housatic.log("This is only in the logs!"); // Add messages to the console
 | log        | message | Adds `message` to Housatic's bot logs. |
 | wait       | length (ms) | Returns a promise that's resolved `length` milliseconds later |
 
-# Mineflayer Object
+# Mineflayer object
 The global `mineflayer` object contains all methods and properties provided by Mineflayer. You can use this to read the bot's surroundings, perform actions as the bot, and loads more. All methods, properties, and functions are listed [here](https://github.com/PrismarineJS/mineflayer/blob/master/docs/api.md#bot).
+
+***
+
+# Using node modules
+With Housatic, you're able to install and use node modules with your bots to unlock the full power of the Javascript ecosystem! It's pretty simple to get set up with a node module too, just follow these steps:
+1. Open a bot folder in terminal
+2. Run `npm install <package>`
+3. Access the node module in your script with `require("<package>")`
