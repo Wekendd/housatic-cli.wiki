@@ -1,7 +1,7 @@
 ### [Home](https://github.com/Wekendd/housatic-cli/wiki)
-### [Getting Started](https://github.com/Wekendd/housatic-cli/wiki/Getting-Started)
+[Getting Started](https://github.com/Wekendd/housatic-cli/wiki/Getting-Started)
 ***
 ### Scripting
-### [Events](https://github.com/Wekendd/housatic-cli/wiki/Events)
-### [Actions](https://github.com/Wekendd/housatic-cli/wiki/Actions)
-### [Advanced](https://github.com/Wekendd/housatic-cli/wiki/Advanced)
+[Events](https://github.com/Wekendd/housatic-cli/wiki/Events)
+[Actions](https://github.com/Wekendd/housatic-cli/wiki/Actions)
+[Advanced](https://github.com/Wekendd/housatic-cli/wiki/Advanced)
