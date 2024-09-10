@@ -15,3 +15,7 @@ housatic.log("This is only in the logs!"); // Log messages to the console
 
 ## Mineflayer object
 The global `mineflayer` object contains all methods and properties provided by Mineflayer. You can use this to read the bot's surroundings, perform actions as the bot, and loads more. All methods, properties, and functions are listed [here](https://github.com/PrismarineJS/mineflayer/blob/master/docs/api.md#bot).
+
+***
+
+Fantastic. This is, for the most part, all you need to create a great bot. [If you need more advanced functionality though, continue reading](https://github.com/Wekendd/housatic-cli/wiki/Advanced).
