@@ -28,4 +28,4 @@ To get it running, from the main menu, select `Control a bot`, and select the na
 ## Scripting
 In Housatic, the way we get bots to actually _do stuff_ is by scripting in Javascript. I recommend you familiarize yourself a little bit with JS basics before getting started with scripting.
 
-When a bot starts up, Housatic runs the `index.js` file in a given bot's folder. So, let's start there. Open this file in the text editor of your choice (though we and just about everyone else recommend VSCode). First off, [let's learn how to listen to events](https://github.com/Wekendd/housatic-cli/wiki/Events).
+When a bot starts up, Housatic runs the `index.js` file in a given bot's folder. So, let's start there. Open this file in the text editor of your choice (though we and just about everyone else recommend VSCode). First off, [let's learn how to listen to events ➜](https://github.com/Wekendd/housatic-cli/wiki/Events)
