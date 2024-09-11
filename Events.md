@@ -50,4 +50,4 @@ register("chat", (name) => {
 
 ***
 
-Great! Now that we know how to work with events, [let's move on to everything else ➜](https://github.com/Wekendd/housatic-cli/wiki/Actions)
+Great! Now that we know how to work with events, [let's move on to everything else. ➜](https://github.com/Wekendd/housatic-cli/wiki/Actions)
