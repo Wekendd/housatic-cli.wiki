@@ -4,4 +4,4 @@ Housatic is a piece of software that helps manage bots in Hypixel Housing. Bots 
 
 This is the CLI version, intended for running the app through command line. For the GUI version, see (Coming Soon).
 
-To get started with using Housatic CLI, [click here ➜](https://github.com/Wekendd/housatic-cli/wiki/Getting-Started)
+To get started with using Housatic CLI, [click here! ➜](https://github.com/Wekendd/housatic-cli/wiki/Getting-Started)
