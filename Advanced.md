@@ -3,7 +3,7 @@ With Housatic, you're able to install and use node modules with your bots to unl
 
 1. **Enable advanced mode:** Control the bot, configure it, and toggle advanced mode*
 2. **Open bot folder in terminal:**  Use `cd` to navigate to your bot's folder
-3. **Install the node module:** Use `npm install <package>` to install modules
-4. **Access the node module:** In your script, use `require("<package>")`.
+3. **Install the node module:** Use `npm install <package-name> —-no-save` to install modules
+4. **Access the node module:** In your script, use `require("<package-name>")`.
 
 *Be careful using code written by others when in advanced mode. Always be sure you know what the code does before running it!
