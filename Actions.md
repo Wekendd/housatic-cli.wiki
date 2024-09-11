@@ -18,4 +18,4 @@ The global `mineflayer` object contains all methods and properties provided by M
 
 ***
 
-Fantastic. This is, for the most part, all you need to create a great bot. [If you need more advanced functionality though, continue reading](https://github.com/Wekendd/housatic-cli/wiki/Advanced).
+Fantastic. This is, for the most part, all you need to create a great bot. If you need more advanced functionality though, [continue reading! ➜](https://github.com/Wekendd/housatic-cli/wiki/Advanced)
