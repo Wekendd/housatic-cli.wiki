@@ -3,7 +3,7 @@ Let's get your bot up and running! First of all, download Housatic from the [rel
 
 * **Windows:** Double click the .exe file, and click `More info`, then `Run anyway`.
 * **MacOS:** Open terminal, and run `chmod 755 /path/to/file`. Then try double clicking the downloaded file. If you get an unidentified developer popup, follow [these](https://support.apple.com/en-mo/guide/mac-help/mh40616/mac) steps.
-* **Linux:** Open terminal, and run `chmod 755 /path/to/file`. Then run double click it or run `./path/to/file` in terminal.
+* **Linux:** Open terminal, and run `chmod 755 /path/to/file`. Then double click it or run `./path/to/file` in terminal.
 
 Upon running the app for the first time, your housatic directory should be created! This directory will hold all of your bots. The location of this directory differs on your OS.
 
