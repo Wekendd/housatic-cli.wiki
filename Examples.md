@@ -38,3 +38,26 @@ for (i = 0; i < 15; i++) {
     await housatic.burstChat("test");
 }
 ```
+
+### Set area to air
+```js
+async function set_air(pos1, pos2) {
+    await housatic.burstChat(`/tp ${pos1.x} ${pos1.y} ${pos1.z}`);
+    await mineflayer.awaitMessage(`Teleporting you to ${pos1.x}, ${pos1.y}, ${pos1.z}.`);
+    await housatic.burstChat(`/pos1`);
+    await mineflayer.awaitMessage(`Position A set to ${pos1.x}, ${pos1.y}, ${pos1.z}.`);
+
+    await housatic.burstChat(`/tp ${pos2.x} ${pos2.y} ${pos2.z}`);
+    await mineflayer.awaitMessage(`Teleporting you to ${pos2.x}, ${pos2.y}, ${pos2.z}.`);
+    await housatic.burstChat(`/pos2`);
+    await mineflayer.awaitMessage(`Position B set to ${pos2.x}, ${pos2.y}, ${pos2.z}.`);
+
+    await housatic.burstChat(`/set air`);
+    await mineflayer.awaitMessage(`Set selected region with Air.`, `Nothing to change!`);
+
+    return;
+}
+
+// Example usage from (0, 0, 0) to (5, 5, 5)
+await set_air({ x:0 y:0 z:0 }, { x:5 y:5 z:5 });
+```
