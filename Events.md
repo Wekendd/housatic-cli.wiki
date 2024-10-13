@@ -1,6 +1,6 @@
 In coding, an event is something that happens, and your program can choose to respond to it. Think of events like things happening in the real world: when you press a button, that’s an event. When you move your mouse, that’s another event. In code, events are things your program can “listen” for and do something when they happen.
 
-Events in Housatic are used to regular occurrences in-game. For example, if you want the bot to detect a player sending a message, you can use the `chat` event.
+Events in Housatic are used to detect regular occurrences in-game. For example, if you want the bot to detect a player sending a message, you can use the `chat` event.
 
 ## Registering an event
 To register an event to Housatic, you can use the global `register()` function. The event's name goes in the first argument, then a function containing code you want to run when the event is triggered goes in the second argument.
