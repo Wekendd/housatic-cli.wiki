@@ -12,7 +12,7 @@ The housatic object contains specialized methods provided by Housatic that are e
 | wait       | duration (ms) | Returns a promise that's resolved `length` milliseconds later |
 | leakChat   | message | Adds `message` to a chat queue which releases messages at a steady rate of 1 message/second to avoid getting kicked for spam. Uses a leaky bucket algorithm with a regen rate of 1 token/s. |
 | burstChat  | message | Adds `message` to a chat queue which releases messages as fast as possible, until it is necessary to slow down to avoid getting kicked for spam. Uses a token bucket algorithm with a 9 token capacity and 1 token/s regeneration rate. |
-| getLocation | Returns a string depending on where the bot is. Returns `house` when in a house, `lobby_housing` when in the Housing lobby, `lobby_other` when in a different lobby, and `limbo` when in limbo.
+| getLocation | | Returns a string depending on where the bot is. Returns `house` when in a house, `lobby_housing` when in the Housing lobby, `lobby_other` when in a different lobby, and `limbo` when in limbo. |
 
 Check [here for example uses](https://github.com/Wekendd/housatic-cli/wiki/Examples) of the Housatic object!
 ***
